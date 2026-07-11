@@ -1,0 +1,6 @@
+{
+  "runnerId": "A12345",
+  "llm": {
+    "model": "llama3.2"
+  }
+}

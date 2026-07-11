@@ -1,0 +1,25 @@
+{
+  "name": "parkrun-calculator",
+  "version": "0.1.0",
+  "description": "Calculate optimal parkrun challenge completion plans",
+  "type": "module",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "pkg . --targets node22-win-x64 --output ../ParkRunCalculator.exe",
+    "test": "node --test ../tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "pkg": {
+    "scripts": [
+      "index.js",
+      "lib/**/*.js"
+    ]
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.3.2"
+  }
+}

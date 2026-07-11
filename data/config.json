@@ -1,0 +1,18 @@
+{
+  "dataSources": {
+    "runnerResults": {
+      "url": "https://www.parkrun.org.uk/parkrunner/{runnerId}/all/"
+    },
+    "challengeDefinitions": {
+      "url": "local:data/sources/challenge-definitions.json"
+    },
+    "eventMetadata": {
+      "url": "https://images.parkrun.com/events.json"
+    }
+  },
+  "llm": {
+    "provider": "ollama",
+    "baseUrl": "http://127.0.0.1:11434",
+    "model": "llama3.2"
+  }
+}

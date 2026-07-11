@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "description": "Parkrun running challenge definitions derived from the Running Challenges browser extension.",
+  "challenges": [
+    {
+      "id": "tourist",
+      "name": "parkrun Tourism",
+      "category": "runner",
+      "type": "distinct-events",
+      "description": "Run at different parkrun events all over the world.",
+      "stages": [
+        { "id": "tourist", "name": "parkrun Tourist", "target": 20 },
+        { "id": "quarter-cowell", "name": "Quarter Cowell", "target": 25 },
+        { "id": "half-cowell", "name": "Half Cowell", "target": 50 },
+        { "id": "three-quarter-cowell", "name": "Three-Quarter Cowell", "target": 75 },
+        { "id": "cowell", "name": "Cowell Club", "target": 100 },
+        { "id": "freyne", "name": "Freyne Club", "target": 250 }
+      ]
+    },
+    {
+      "id": "alphabeteer",
+      "name": "Alphabeteer",
+      "category": "runner",
+      "type": "start-letters",
+      "letters": "abcdefghijklmnopqrstuvwyz",
+      "description": "Run at parkrun locations starting with each letter of the English alphabet (except X)."
+    },
+    {
+      "id": "double-ton",
+      "name": "Tons of runs",
+      "category": "runner",
+      "type": "same-event-count",
+      "description": "Run 100+ or 200+ times at the same location.",
+      "stages": [
+        { "id": "single-ton", "name": "Single-ton", "target": 100 },
+        { "id": "double-ton", "name": "Double-ton", "target": 200 }
+      ]
+    },
+    {
+      "id": "stopwatch-bingo",
+      "name": "Stopwatch Bingo",
+      "category": "runner",
+      "type": "stopwatch-bingo",
+      "description": "Collect all the seconds from 00 to 59 in your finishing times."
+    },
+    {
+      "id": "pirates",
+      "name": "Pirates!",
+      "category": "runner",
+      "type": "start-letters",
+      "letters": "cccccccr",
+      "description": "Run seven Cs and an R (say it out loud)."
+    },
+    {
+      "id": "stayin-alive",
+      "name": "Stayin' Alive",
+      "category": "runner",
+      "type": "start-letters",
+      "letters": "bgbgbg",
+      "description": "Run three Bees and three Gees."
+    },
+    {
+      "id": "compass-club",
+      "name": "Compass Club",
+      "category": "runner",
+      "type": "name-contains-words",
+      "words": ["north", "south", "east", "west"],
+      "description": "Run at a parkrun named after each of the four compass points."
+    },
+    {
+      "id": "full-ponty",
+      "name": "The Full Ponty",
+      "category": "runner",
+      "type": "named-events",
+      "eventShortNames": ["Pontefract", "Pontypool", "Pontypridd", "Pont y Bala"],
+      "description": "Run at all the parkruns named ponty... or ponte..."
+    },
+    {
+      "id": "pilgrimage",
+      "name": "Bushy Pilgrimage",
+      "category": "runner",
+      "type": "named-events",
+      "eventShortNames": ["Bushy Park"],
+      "description": "Run at Bushy parkrun, where it all began."
+    },
+    {
+      "id": "christmas-day",
+      "name": "Christmas Day",
+      "category": "runner",
+      "type": "calendar-dates",
+      "dates": [{ "month": 12, "day": 25 }],
+      "description": "Run a parkrun on the 25th of December."
+    },
+    {
+      "id": "nyd-double",
+      "name": "NYD Double",
+      "category": "runner",
+      "type": "nyd-double",
+      "description": "Run two parkruns on one New Year's Day."
+    },
+    {
+      "id": "groundhog-day",
+      "name": "Groundhog Day",
+      "category": "runner",
+      "type": "groundhog-day",
+      "description": "Finish with the same time at the same parkrun location on two consecutive parkruns."
+    },
+    {
+      "id": "all-weather-runner",
+      "name": "All Weather Runner",
+      "category": "runner",
+      "type": "calendar-months",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "description": "Run in each month of the year."
+    },
+    {
+      "id": "obsessive",
+      "name": "parkrun Obsessive",
+      "category": "runner",
+      "type": "calendar-year-count",
+      "description": "Run at 30+ (bronze), 40+ (silver), or 50+ (gold) parkruns in a calendar year.",
+      "stages": [
+        { "id": "bronze", "name": "Bronze", "target": 30 },
+        { "id": "silver", "name": "Silver", "target": 40 },
+        { "id": "gold", "name": "Gold", "target": 50 }
+      ]
+    },
+    {
+      "id": "record-breaker",
+      "name": "Record Breaker",
+      "category": "runner",
+      "type": "radius-events",
+      "description": "Run all the parkrun events within 33km, 45km, and 78km of your average parkrun location.",
+      "stages": [
+        { "id": "record-breaker-33", "name": "33", "radiusKm": 33 },
+        { "id": "record-breaker-45", "name": "45", "radiusKm": 45 },
+        { "id": "record-breaker-78", "name": "78", "radiusKm": 78 }
+      ]
+    }
+  ]
+}

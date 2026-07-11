@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://parkruncalculator.local/schemas/config.local.json",
+  "title": "ParkRunCalculator local configuration overlay",
+  "description": "User-specific settings merged over data/config.json. Copy to config.local.json and customise.",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "runnerId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Default parkrun athlete ID used when /runner or /plan is invoked without an explicit ID."
+    },
+    "dataSources": {
+      "type": "object",
+      "description": "Optional overrides for shared data source URLs.",
+      "properties": {
+        "runnerResults": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "challengeDefinitions": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "eventMetadata": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "llm": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "type": "string",
+          "enum": ["ollama"]
+        },
+        "baseUrl": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri"
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

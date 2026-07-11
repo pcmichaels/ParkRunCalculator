@@ -1,0 +1,14 @@
+﻿# Local agent personality files (see AGENTS.md)
+agents/
+
+# Node.js
+src/node_modules/
+
+# Downloaded runner and challenge cache (configuration stays tracked)
+data/runners/
+data/challenges/
+data/.last-parkrun-request
+data/config.local.json
+
+# Packaged executable (build with utils/build.ps1)
+ParkRunCalculator.exe

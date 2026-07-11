@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://parkruncalculator.local/schemas/config.json",
+  "title": "ParkRunCalculator configuration",
+  "description": "Data source URLs for runner results, challenge definitions, and event metadata.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["dataSources"],
+  "properties": {
+    "dataSources": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "runnerResults",
+        "challengeDefinitions",
+        "eventMetadata"
+      ],
+      "properties": {
+        "runnerResults": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url"],
+          "properties": {
+            "url": {
+              "type": "string",
+              "minLength": 1,
+              "format": "uri",
+              "description": "URL template for runner results. May include {runnerId} placeholder."
+            }
+          }
+        },
+        "challengeDefinitions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url"],
+          "properties": {
+            "url": {
+              "type": "string",
+              "minLength": 1,
+              "format": "uri",
+              "description": "URL for parkrun challenge definitions. Supports https:// or local: paths relative to the project root."
+            }
+          }
+        },
+        "eventMetadata": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url"],
+          "properties": {
+            "url": {
+              "type": "string",
+              "minLength": 1,
+              "format": "uri",
+              "description": "URL for parkrun event metadata."
+            }
+          }
+        }
+      }
+    },
+    "llm": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "type": "string",
+          "enum": ["ollama"],
+          "description": "Local LLM provider. Only ollama is supported."
+        },
+        "baseUrl": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "description": "Base URL for the local Ollama API."
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Ollama model name used for plan generation."
+        }
+      }
+    }
+  }
+}
